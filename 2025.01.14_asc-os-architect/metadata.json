@@ -1,0 +1,5 @@
+{
+  "name": "ASC-OS Architect",
+  "description": "A governed AI-powered workspace enforcing strict priority rules, routing, and tool contracts for text analysis, image generation, and image editing.",
+  "requestFramePermissions": []
+}
